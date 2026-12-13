@@ -225,4 +225,3 @@ dependencies:
     - ttach==0.0.3
     - waitress==2.0.0
     - werkzeug==2.0.1
-prefix: /Users/human/opt/anaconda3/envs/cv
